@@ -257,8 +257,7 @@ var DEFAULT_SETTINGS = {
   delay: 500,
   key: "ShiftLeft",
   shortcuts: [
-    { command: "command-palette:open", key: "ShiftLeft", lastKeyUpTime: 0 },
-    { command: "omnisearch:show-modal", key: "ShiftRight", lastKeyUpTime: 0 }
+    { command: "command-palette:open", key: "ShiftLeft", lastKeyUpTime: 0 }
   ]
 };
 var Doubleshift3 = class extends import_obsidian4.Plugin {
