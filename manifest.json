@@ -1,0 +1,10 @@
+{
+  "id": "doubleshift-patched",
+  "name": "Doubleshift Patched",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.3",
+  "description": "Patched fork of Doubleshift: press a key twice to run a command; press twice again to close its modal.",
+  "author": "uncle-jasper (fork of Doubleshift by Qwyntex)",
+  "authorUrl": "https://github.com/uncle-jasper",
+  "isDesktopOnly": false
+}
